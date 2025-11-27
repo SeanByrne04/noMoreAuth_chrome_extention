@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "No More Authenticator",
+  "version": "1.0",
+  "description": "Automatically click email login instead of authenticator.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "icons": {
+    "128": "icon.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "No More Authenticator",
+    "default_icon": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
